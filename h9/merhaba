@@ -1,0 +1,13 @@
+# oyuncu_karsila isminde bir fonksiyon oluştur. Parametre olarak oyuncunun adını alsın ve karşılama mesajı yazdırsın.
+
+
+# BEKLENEN ÇIKTI:
+# Hoş geldin Burak
+# Maceraya hazır mısın?
+
+def hi(ad):
+    print(f"Hoş geldin {ad}")
+    print("Maceraya hazır mısın?")
+
+ad = input("Oyuncunun adını girin: ")
+hi(ad)
